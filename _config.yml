@@ -1,4 +1,3 @@
-
 # Remote theme directory
 remote_theme: analytics-link/analytics-link.github.io
 
@@ -9,7 +8,7 @@ plugins:
 
 #-------------------------------
 # General Site Settings
-title: "Frank Ohene-Darkoh | Data Engineer & Data Science Portfolio"
+title: "Frank Ohene-Darkoh | Data Engineer Portfolio"
 
 description: >-
   I'm Frank Ohene-Darkoh, a data engineer and analytics professional based
@@ -27,7 +26,7 @@ url: "https://ohenedarkoh.github.io"
 
 #-------------------------------
 # About Section
-subtitle: Data Engineering <span style="color:#add8e6">& Data Science</span>
+subtitle: Data Engineering <span style="color:#add8e6">& Analytics</span>
 location: "Accra, Ghana"
 
 resume_url: "https://drive.google.com/file/d/1n3IGOuak_LVhnd2XLWxRJ8fxGFVkIU0U/view?usp=sharing"
@@ -39,6 +38,7 @@ avatar_image: images/frank.jpg
 # Note: The theme configuration uses the key "linkedln".
 linkedln: "https://www.linkedin.com/in/frank-ohene-darkoh-44412222b"
 github: "https://github.com/Ohenedarkoh"
+email: "[YOUR_EMAIL@example.com]" # TODO: Replace with your email
 
 #-------------------------------
 # Pagination
